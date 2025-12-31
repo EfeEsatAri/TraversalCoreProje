@@ -51,34 +51,50 @@ Katmanlı mimari yapısı ve modern yazılım geliştirme prensipleri esas alın
 Bu proje, ASP.NET Core ekosisteminde kurumsal mimari yaklaşımını uygulamalı olarak deneyimlemek ve
 gerçek hayat senaryolarına uygun bir web uygulaması geliştirmek amacıyla oluşturulmuştur.
 # Fotoğraflar
-![Mısafır Gırıs](https://github.com/user-attachments/assets/51a77cf5-24d3-45a8-b3e3-ea1f3c9b34e6)
+![Mısafır Gırıs](https://github.com/user-attachments/assets/3ad243dc-b894-484e-9586-d2924c627a93)
 #
-![Mısafır Profil](https://github.com/user-attachments/assets/8504d1f4-9240-4f27-bd09-c18207cd78b9)
+![Mısafır Profil](https://github.com/user-attachments/assets/dcef0fc0-e81f-41fc-bd25-6fb814cb3c2b)
 #
-![Mısafır Tur Rotaları](https://github.com/user-attachments/assets/d49a6927-4e81-440c-9806-226c3f6bdcbb)
+![Mısafır Tur Rotaları](https://github.com/user-attachments/assets/ce81543f-e094-4653-aa24-8ddc850d8b80)
 #
-![Mısafır Son Rotalar](https://github.com/user-attachments/assets/ff662ebd-5b4e-49ee-b74c-1a5145f10f83)
+![Mısafır Son Rotalar](https://github.com/user-attachments/assets/da41eff8-fd07-48db-b181-9d335494023c)
 #
-![Mısafır Onay Bekleyen](https://github.com/user-attachments/assets/210183bc-7b8a-41c2-b2d7-1eeb01c2eaf9)
+![Mısafır Onay Bekleyen](https://github.com/user-attachments/assets/4d70e660-cd0f-47d4-83cb-082d1d4a1672)
 #
-![Site](https://github.com/user-attachments/assets/4d97bb7d-6da6-4f99-b050-6bb4f4de3c1e)
+![Site](https://github.com/user-attachments/assets/18b85ba3-bbac-4492-a796-e86cd961a30b)
 #
-![Site Rotalar](https://github.com/user-attachments/assets/a303a4cd-d1fe-4bdb-a559-6eede89f9c16)
+![Site Rotalar](https://github.com/user-attachments/assets/ec59235c-b8c0-4faa-a3f3-8b97131c4c90)
 #
-![Site Rehberlerimiz](https://github.com/user-attachments/assets/cb60da9a-57c3-4119-9611-76b35c2bdf10)
+![Site Rehberlerimiz](https://github.com/user-attachments/assets/e96590b7-1b54-47ef-bbba-f28b56f4d42e)
 #
-![Site Hakkında](https://github.com/user-attachments/assets/c3bc831b-0d08-4ee6-ad66-0acd362b3055)
+![Site Hakkında](https://github.com/user-attachments/assets/a712059e-08a3-46f5-bd94-108b0d391806)
 #
-![Site Tur Rotaları](https://github.com/user-attachments/assets/b04e5115-05ca-4f77-abf1-580fef1c90b3)
+![Site Tur Rotaları](https://github.com/user-attachments/assets/c3933810-8ebb-4de6-a4b4-68077139ee0b)
 #
-![Site BİLGİ](https://github.com/user-attachments/assets/4b10412a-faa1-487c-aea6-c13cd3486458)
+![Site BİLGİ](https://github.com/user-attachments/assets/f34391ce-3bbe-4c02-a771-e0b4df51924a)
 #
-![Site İletişim](https://github.com/user-attachments/assets/757ac14d-436f-4e01-b372-3087ec71ee86)
+![Site İletişim](https://github.com/user-attachments/assets/e65c25ec-a6ea-450e-931a-b4ee651490bd)
 #
-![Admin](https://github.com/user-attachments/assets/ecfb0fa0-76a0-45b3-a337-461289cb0903)
+![Admin](https://github.com/user-attachments/assets/6d362bce-cd73-4dc8-8157-88a065788131)
 #
-![Admin Rehber](https://github.com/user-attachments/assets/76e4f389-695d-4a03-834b-5d4834bae1ca)
+![Admin Rehber](https://github.com/user-attachments/assets/01bef3e7-869c-4572-9c29-c445a6541f2d)
 #
-![Admin Excel](https://github.com/user-attachments/assets/60dc2f80-9b1f-4db0-acfc-d8696a78d71d)
+![Admin Excel](https://github.com/user-attachments/assets/390f1ffd-ee75-4875-9068-636cd81315b8)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
